@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
+@import "tailwindcss";
+
+/* Gearoom theme - brand green taken from the logo. Tweak the values here and the whole site updates. */
+@theme {
+  --color-brand-50:  #ecf8f0;
+  --color-brand-100: #d3efdd;
+  --color-brand-500: #1f9d55;
+  --color-brand-600: #168a47;
+  --color-brand-700: #0f6f39;
+  --color-ink:       #1f2937;
+  --color-accent:    #f59e0b;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-gray-50 text-ink antialiased;
+}
+
+/* Reusable component classes (Tailwind v4 uses @utility for these) */
+@utility btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-semibold transition disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-brand-600 px-4 py-2 font-semibold text-white transition hover:bg-brand-700 disabled:opacity-50;
+}
+@utility btn-outline {
+  @apply inline-flex items-center justify-center rounded-lg border border-brand-600 px-4 py-2 font-semibold text-brand-700 transition hover:bg-brand-50 disabled:opacity-50;
+}
+@utility input {
+  @apply w-full rounded-lg border border-gray-300 bg-white px-3 py-2 outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+}
