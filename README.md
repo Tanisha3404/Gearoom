@@ -128,9 +128,4 @@ server/                Express API
 
 18 tables, including users, addresses, categories, brands, products, product images, vehicles and fitment, carts, orders and order items, payments, reviews, wishlists, coupons and password resets. The full schema is in [`server/db/schema.sql`](server/db/schema.sql).
 
-![ER diagram](docs/er-diagram.png)
-
-## Architecture
-
-![Architecture](docs/architecture.png)
 
