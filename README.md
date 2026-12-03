@@ -49,7 +49,7 @@ A full-stack e-commerce app for car parts. Pick your vehicle once, and Gearoom s
 | Admin | admin@demo.com | Admin@123 |
 | Customer | demo@user.com | Demo@123 |
 
-**Test payment (Razorpay test mode):** use card `4111 1111 1111 1111`, any future expiry date and any CVV. See [Razorpay's test card list](https://razorpay.com/docs/payments/payments/test-card-details/) for other options.
+**Test payment (Razorpay test mode):** use the test card `4718 6091 0820 4366` (Visa), 5104 0600 0000 0008 (Mastercard) any future expiry date, any CVV, and any 4–10 digit OTP. See [Razorpay's test card list](https://razorpay.com/docs/payments/payments/test-cards) for other options.
 
 **Coupons to try:** `WELCOME10` (10% off, minimum ₹999, up to ₹500) and `FLAT200` (₹200 off, minimum ₹1999).
 
